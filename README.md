@@ -11,8 +11,8 @@ Amplicon sequencing pipeline and downstream analyses for the microbial and eukar
 **Sampling zones:**
 - Los Gigantes (Tenerife)
 - Santa Úrsula (Tenerife)
-- Gran Canaria 1
-- Gran Canaria 2
+- Taliarte (Gran Canaria 1)
+- Taliarte (Gran Canaria 2)
 
 Samples were classified by health status: **Poor**, **Intermediate**, and **Healthy**.
 
