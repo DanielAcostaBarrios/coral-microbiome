@@ -54,4 +54,4 @@ Samples were classified by health status: **Poor**, **Intermediate**, and **Heal
 ## Notes
 
 - Raw FASTQ files and output files (plots, CSVs) are not included in this repository.
-- All scripts are designed to be run sequentially from top to bottom.
+- In each amplicon directory (16S, 18S), the `coralcheck` script should be run first, as it prepares the data required by the remaining scripts.
